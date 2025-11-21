@@ -1,4 +1,5 @@
-.header-logo {
-  width: 200px;
-  height: auto;
+@import "tailwindcss";
+
+body {
+  padding: 1rem;
 }
