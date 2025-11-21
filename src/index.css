@@ -3,14 +3,14 @@
 @font-face {
   font-family: "Belamor";
   src: url("/src/assets/fonts/Belamor.ttf") format("truetype");
-  font-weight: 400;
+  font-weight: 300;
   font-style: normal;
 }
 
 @font-face {
   font-family: "Monserrat";
   src: url("/src/assets/fonts/Montserrat.ttf") format("truetype");
-  font-weight: 400;
+  font-weight: 350;
   font-style: normal;
 }
 
@@ -26,8 +26,19 @@
 .bg-main {
   background-color: #007bff;
 }
+.fontColor {
+  color: #007bff;
+}
+
+.logo {
+  font-family: Belamor;
+  font-size: 25px;
+  font-weight: 200;
+  color: #ffffff;
+}
 
 body {
-  padding: 1rem;
   font-family: Monserrat;
+  background-color: #000000;
+  color: #ffffff;
 }
