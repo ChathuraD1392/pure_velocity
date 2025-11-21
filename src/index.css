@@ -1,5 +1,20 @@
 @import "tailwindcss";
 
+@font-face {
+  font-family: "Belamor";
+  src: url("/src/assets/fonts/Belamor.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Monserrat";
+  src: url("/src/assets/fonts/Montserrat.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+
 body {
   padding: 1rem;
+  font-family: Monserrat;
 }
