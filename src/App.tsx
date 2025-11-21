@@ -3,7 +3,7 @@ import "./App.css";
 function App() {
   return (
     <>
-      <div>Pure Velocity</div>
+      <div className="">Pure Velocity</div>
     </>
   );
 }
